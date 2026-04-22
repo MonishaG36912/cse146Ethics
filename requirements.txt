@@ -1,0 +1,167 @@
+# CSE 102 Algorithm Showcase Project - Requirements
+
+## Python Version
+Python 3.7+
+
+## Required Libraries
+No external dependencies required!
+
+All implementations use only Python standard library:
+- `heapq` - for priority queues (Dijkstra, Huffman)
+- `collections` - for Counter (Huffman)
+- Standard data structures: lists, dicts, sets
+
+## Installation
+
+1. Navigate to project directory:
+   ```bash
+   cd cse102TAproject
+   ```
+
+2. (Optional) Create virtual environment:
+   ```bash
+   python -m venv venv
+   source venv/bin/activate  # On Windows: venv\Scripts\activate
+   ```
+
+3. No additional packages to install!
+
+## Running the Project
+
+### Run all tests:
+```bash
+python tests/test_all.py
+```
+
+### Run individual algorithm:
+```bash
+python dynamic_programming/lcs.py
+python dynamic_programming/knapsack.py
+python dynamic_programming/edit_distance.py
+python graph_algorithms/kruskal_mst.py
+python graph_algorithms/dijkstra.py
+python graph_algorithms/floyd_warshall.py
+python greedy_algorithms/huffman.py
+python greedy_algorithms/activity_selection.py
+python greedy_algorithms/fractional_knapsack.py
+```
+
+### View complexity analysis:
+```bash
+python analysis/complexity_analysis.py
+```
+
+### Read study guide:
+```bash
+python STUDY_GUIDE.py
+```
+
+### Read interview guide:
+```bash
+python INTERVIEW_GUIDE.py
+```
+
+## Project Structure
+
+```
+cse102TAproject/
+├── README.md                      # Project overview
+├── STUDY_GUIDE.py                 # Comprehensive learning guide
+├── INTERVIEW_GUIDE.py             # TA interview talking points
+├── requirements.txt               # This file
+│
+├── dynamic_programming/           # DP algorithms
+│   ├── __init__.py
+│   ├── lcs.py                     # Longest Common Subsequence
+│   ├── knapsack.py                # 0/1 Knapsack Problem
+│   └── edit_distance.py           # Edit Distance (Levenshtein)
+│
+├── graph_algorithms/              # Graph algorithms
+│   ├── __init__.py
+│   ├── kruskal_mst.py             # Minimum Spanning Tree
+│   ├── dijkstra.py                # Single-Source Shortest Paths
+│   └── floyd_warshall.py          # All-Pairs Shortest Paths
+│
+├── greedy_algorithms/             # Greedy algorithms
+│   ├── __init__.py
+│   ├── huffman.py                 # Huffman Coding
+│   ├── activity_selection.py      # Activity Selection Problem
+│   └── fractional_knapsack.py     # Fractional Knapsack
+│
+├── analysis/                      # Algorithm analysis
+│   └── complexity_analysis.py     # Detailed complexity breakdown
+│
+└── tests/                         # Test suite
+    └── test_all.py                # Comprehensive tests
+```
+
+## Key Features
+
+### Implementations
+- **Complete algorithms** with multiple solution approaches
+- **Space optimization** techniques demonstrated
+- **Time-space tradeoffs** explained
+
+### Documentation
+- Detailed docstrings explaining algorithm and complexity
+- Comments on non-obvious implementation details
+- Recurrence relations and mathematical notation
+- Real-world applications
+
+### Testing
+- Comprehensive test suite for all algorithms
+- Edge cases: empty input, single element, impossible cases
+- Verification of correctness
+
+### Learning Resources
+- Study guide with algorithm paradigms explained
+- Complexity analysis with derivations
+- Interview preparation guide
+- Talking points for explaining concepts
+
+## Complexity Quick Reference
+
+### Dynamic Programming
+| Algorithm | Time | Space | Space-Opt |
+|-----------|------|-------|-----------|
+| LCS | O(m*n) | O(m*n) | O(min(m,n)) |
+| 0/1 Knapsack | O(n*W) | O(n*W) | O(W) |
+| Edit Distance | O(m*n) | O(m*n) | O(min(m,n)) |
+
+### Graph Algorithms
+| Algorithm | Time | Space | Properties |
+|-----------|------|-------|-----------|
+| Kruskal MST | O(E log E) | O(V+E) | Greedy, sparse |
+| Dijkstra | O((V+E) log V) | O(V) | Greedy, non-negative |
+| Floyd-Warshall | O(V³) | O(V²) | DP, detects negative |
+
+### Greedy Algorithms
+| Algorithm | Time | Space | Optimal |
+|-----------|------|-------|---------|
+| Huffman | O(n log n) | O(n) | Yes |
+| Activity Selection | O(n log n) | O(1) | Yes |
+| Fractional Knapsack | O(n log n) | O(n) | Yes |
+
+## Study Tips
+
+1. **Understand before memorizing**: Read the algorithm explanation before implementation
+2. **Trace through examples**: Use the test cases, trace by hand
+3. **Verify complexity**: Count operations to derive O(n log n), etc.
+4. **Compare approaches**: See why DP works here, greedy there
+5. **Teach it back**: Explain each algorithm to someone else
+6. **Identify patterns**: Recognize when to use DP vs Greedy vs something else
+
+## Professor Discussion Points
+
+Use this project to demonstrate:
+- ✓ Algorithmic depth: multiple solutions and tradeoffs
+- ✓ Implementation quality: clean, tested, documented code
+- ✓ Communication: clear explanations in docstrings
+- ✓ Teaching readiness: can explain why algorithm works
+- ✓ Problem recognition: knowing when to use each paradigm
+- ✓ Practical experience: tested on real examples
+
+---
+
+*This project was created to demonstrate mastery of algorithmic concepts
+for a CSE 102 Teaching Assistant position.*
