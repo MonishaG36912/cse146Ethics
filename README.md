@@ -1,1 +1,1 @@
-# cse146Ethics
+# cse102 TA Project
